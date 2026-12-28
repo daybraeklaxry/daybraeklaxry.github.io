@@ -1,0 +1,342 @@
+{
+  "site": {
+    "name": "Xvyuan Liu",
+    "monogram": "XL",
+    "title": "Xvyuan Liu",
+    "description": "Xvyuan Liu — Incoming Ph.D. student at the College of AI, Tsinghua University, working on physical coding models, Robot-Use Agents (RUA), world models, and time series modeling.",
+    "email": "1849051801@qq.com",
+    "lastUpdated": "December 2026",
+    "copyrightYear": "2026",
+    "links": {
+      "email": "mailto:1849051801@qq.com",
+      "scholar": "https://scholar.google.com/citations?user=a2gbKW8AAAAJ",
+      "semanticScholar": "https://www.semanticscholar.org/author/Xvyuan-Liu/2362148042",
+      "github": "https://github.com/daybraeklaxry",
+      "cvPlaceholderPath": "assets/files/Xvyuan_Liu_CV.pdf",
+      "slidesPlaceholderPath": "assets/slides/research_slides.pdf"
+    }
+  },
+  "hero": {
+    "avatarPath": "assets/img/avatar.jpg",
+    "bioParagraphsHtml": [
+      "Hello! I am an incoming Ph.D. student at the <a href=\"https://collegeai.tsinghua.edu.cn\" target=\"_blank\" rel=\"noopener\">College of AI, Tsinghua University</a>, advised by <a href=\"https://fi.ee.tsinghua.edu.cn/~gaochen/\" target=\"_blank\" rel=\"noopener\">Chen Gao</a> and <a href=\"https://fi.ee.tsinghua.edu.cn/\" target=\"_blank\" rel=\"noopener\">Yong Li</a>. I am currently a senior undergraduate in the Computer Science Top-Notch Class (Honors Program) in the <a href=\"https://dase.ecnu.edu.cn/\" target=\"_blank\" rel=\"noopener\">School of Data Science and Engineering</a> at <a href=\"https://www.ecnu.edu.cn/\" target=\"_blank\" rel=\"noopener\">East China Normal University</a> (ECNU), advised by <a href=\"https://hujilin1229.github.io/\" target=\"_blank\" rel=\"noopener\">Jilin Hu</a> and <a href=\"https://binyangdk.github.io/\" target=\"_blank\" rel=\"noopener\">Bin Yang</a>.",
+      "I am currently a research intern at <a href=\"https://www.manifoldai.cn\" target=\"_blank\" rel=\"noopener\">Manifold AI</a>, where I serve as the training leader for Robot-Use Agents (RUA). My research has been published at top venues including AAAI (Oral), EMNLP (Oral), ICLR, ICML, NeurIPS, and CoRL Workshop, and our physical coding model <a href=\"https://arxiv.org/abs/2612.15470\" target=\"_blank\" rel=\"noopener\">Phycoder</a> was recently featured by Synced (机器之心).",
+      "My research focuses on building generalizable embodied agents through <a class=\"peek-trigger\" href=\"#peek-rua\" aria-controls=\"peek-rua\" role=\"button\" aria-expanded=\"false\">physical coding and recursive self-improvement</a> and <a class=\"peek-trigger\" href=\"#peek-wm\" aria-controls=\"peek-wm\" role=\"button\" aria-expanded=\"false\">world models for planning and control</a>, building on my foundation in <a class=\"peek-trigger\" href=\"#peek-ts\" aria-controls=\"peek-ts\" role=\"button\" aria-expanded=\"false\">irregular time series and multi-agent dynamics</a>."
+    ],
+    "peekCards": [
+      {
+        "id": "peek-rua",
+        "heading": "Physical Coding & Self-Improving Robot Agents",
+        "bullets": [
+          "Lead training for Phycoder (featured by Synced / 机器之心), a physical coding model trained via efficient reinforcement learning (SPARK) that compiles visual scenes into executable 6-DoF control for native Robot-Use Agents (RUA).",
+          "Co-first author of R²SI, a bi-level agentic system that enables cross-task recursive robot self-improvement by refining shared skills, instructions, and control tools without updating model weights."
+        ]
+      },
+      {
+        "id": "peek-wm",
+        "heading": "World Models for Planning, Control & Evaluation",
+        "bullets": [
+          "Co-first author of CriticJEPA (using hierarchical world models as critics over flow proposals), Aim Short to Reach Far (CoRL 2026 Workshop; training-free Anchored Planning), and CAER (causal action effect reweighting).",
+          "Contributed to unified world-action architectures and benchmarks including WorldArena 2.0 (ICLR 2027), UniW(A)M (ICLR 2027), IMPACT, MAWAM, HandWorldBench, and World-as-Prompt."
+        ]
+      },
+      {
+        "id": "peek-ts",
+        "heading": "Irregular Time Series & Multi-Agent Dynamics",
+        "bullets": [
+          "Co-first author of APN (AAAI 2026 Oral) and ASTGI (ICLR 2026) for irregular multivariate time series forecasting, alongside TFMixer (ICML 2026), SEER (ICML 2026), and DBLoss (NeurIPS 2025).",
+          "Co-first author of ST-EVO (EMNLP 2026 Oral) on generative spatio-temporal evolution of multi-agent communication topologies."
+        ]
+      }
+    ],
+    "affiliations": [
+      {
+        "logo": "assets/img/logos/tsinghua.png",
+        "org": "Tsinghua University",
+        "role": "Incoming Ph.D. student, College of AI"
+      },
+      {
+        "logo": "assets/img/logos/manifold.png",
+        "org": "Manifold AI",
+        "role": "Research Intern · RUA Training Lead"
+      },
+      {
+        "logo": "assets/img/logos/ecnu.png",
+        "org": "East China Normal University",
+        "role": "B.Eng. student, CS Top-Notch Class"
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "Dec 2026",
+      "html": "Our physical coding model <a href=\"https://arxiv.org/abs/2612.15470\" target=\"_blank\" rel=\"noopener\">Phycoder</a> (Tsinghua × Manifold AI) was featured by <span class=\"award\">Synced (机器之心)</span> on Dec 27 for advancing from CUA to native Robot-Use Agents (RUA)!"
+    },
+    {
+      "date": "Dec 2026",
+      "html": "Released <a href=\"https://arxiv.org/abs/2612.15470\" target=\"_blank\" rel=\"noopener\">Phycoder</a> and <a href=\"https://arxiv.org/abs/2612.11024\" target=\"_blank\" rel=\"noopener\">R²SI</a> on physical coding models and recursive robot self-improvement."
+    },
+    {
+      "date": "Nov 2026",
+      "html": "Released <a href=\"https://arxiv.org/abs/2611.32357\" target=\"_blank\" rel=\"noopener\">CriticJEPA</a>, showing that frozen hierarchical world models serve as stronger critics than gradient optimizers for robotic planning."
+    },
+    {
+      "date": "Oct 2026",
+      "html": "Two papers — <a href=\"https://arxiv.org/abs/2605.17912\" target=\"_blank\" rel=\"noopener\">WorldArena 2.0</a> and <a href=\"https://arxiv.org/abs/2610.18697\" target=\"_blank\" rel=\"noopener\">UniW(A)M</a> — were accepted to <b>ICLR 2027</b>!"
+    },
+    {
+      "date": "Sep 2026",
+      "html": "<a href=\"https://arxiv.org/abs/2609.30036\" target=\"_blank\" rel=\"noopener\">Aim Short to Reach Far</a> was accepted to the <b>CoRL 2026 Workshop</b> on <em>Do Robots Need World Models?</em>"
+    },
+    {
+      "date": "Aug 2026",
+      "html": "<a href=\"https://arxiv.org/abs/2602.14681\" target=\"_blank\" rel=\"noopener\">ST-EVO</a> was selected for an <span class=\"award\">Oral Presentation</span> at <b>EMNLP 2026</b>!"
+    },
+    {
+      "date": "Jul 2026",
+      "html": "Joined <a href=\"https://www.manifoldai.cn\" target=\"_blank\" rel=\"noopener\">Manifold AI</a> as a research intern and RUA training leader."
+    },
+    {
+      "date": "May 2026",
+      "html": "Two papers — <a href=\"https://arxiv.org/abs/2602.00589\" target=\"_blank\" rel=\"noopener\">SEER</a> and <a href=\"https://arxiv.org/abs/2602.00582\" target=\"_blank\" rel=\"noopener\">TFMixer</a> — were accepted to <b>ICML 2026</b>!"
+    },
+    {
+      "date": "Jan 2026",
+      "html": "<a href=\"https://arxiv.org/abs/2509.23313\" target=\"_blank\" rel=\"noopener\">ASTGI</a> was accepted to <b>ICLR 2026</b>!"
+    },
+    {
+      "date": "Jan 2026",
+      "html": "<a href=\"https://arxiv.org/abs/2505.11250\" target=\"_blank\" rel=\"noopener\">APN</a> was selected for an <span class=\"award\">Oral Presentation</span> at <b>AAAI 2026</b>!"
+    },
+    {
+      "date": "Sep 2025",
+      "html": "<a href=\"https://arxiv.org/abs/2510.23672\" target=\"_blank\" rel=\"noopener\">DBLoss</a> was accepted to <b>NeurIPS 2025</b>!"
+    }
+  ],
+  "publications": [
+    {
+      "id": "phycoder",
+      "selected": true,
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "authorsHtml": "<b>Xvyuan Liu</b>*, Honglin Zhang*, Zhiheng Zheng, Zhaolu Wang, Zhuohang Li, Jingbo Xu, Yuwei Du, Jianjie Fang, Xin Zhang, Rongze Tang, Wentao Jiang, Zinuo Zhang, Changxi Wen, Xinchang Zhang, Zekai Chen, Lihong Wang, Liangwei Qin, Yiping Ma, Shuohang Zhang, Haisheng Su, Fengli Xu, Chen Gao†, Wei Wu, Yong Li†",
+      "venueHtml": "Preprint, Dec 2026 / <span class=\"award\">Featured by Synced (机器之心)</span>",
+      "tldr": "Introduces Phycoder, a physical coding model trained with efficient reinforcement learning (SPARK) and zero human demonstrations that compiles live visual observations and physical constraints into executable 6-DoF robot control code, bridging native VLM reasoning and generalizable Robot-Use Agents (RUA).",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2612.15470" },
+        { "label": "project", "url": "https://manifoldai-research.github.io/phycoder/" },
+        { "label": "code", "url": "https://github.com/manifoldai-research/phycoder" }
+      ]
+    },
+    {
+      "id": "r2si",
+      "selected": true,
+      "title": "R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents",
+      "authorsHtml": "Honglin Zhang*, <b>Xvyuan Liu</b>*, Zhaolu Wang*, Wentao Jiang*, Zhiheng Zheng, Yuwei Du, Chunjia Zhu, Zinuo Zhang, Changxi Wen, Shengyuan Wang, Xiaoqian Qi, Xin Jin, Zhaokun Yue, Haisheng Su, Fengli Xu, Wei Wu, Chen Gao†, Yong Li†",
+      "venueHtml": "Preprint, Dec 2026",
+      "tldr": "Proposes a bi-level agentic system for recursive robot self-improvement in which an inner robot actor executes tasks with skills and Python control tools while an outer recursion agent diagnoses multi-episode failures and refines shared instructions and tools without updating model weights.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2612.11024" },
+        { "label": "code", "url": "https://github.com/manifoldai-research/R2SI" }
+      ]
+    },
+    {
+      "id": "criticjepa",
+      "selected": true,
+      "title": "CriticJEPA: World Models Are Better Critics Than Optimizers",
+      "authorsHtml": "<b>Xvyuan Liu</b>*, Jianjie Fang*, Honglin Zhang*, Zhaolu Wang, Xin Zhang, Wei Wu, Fengli Xu, Chen Gao†, Yong Li†",
+      "venueHtml": "Preprint, Nov 2026",
+      "tldr": "Shows that instead of directly optimizing actions against a learned latent world model—which often exploits model prediction errors—using a hierarchical world model as a critic to score and select among goal-conditioned flow proposals yields substantially more reliable robotic planning.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2611.32357" },
+        { "label": "project", "url": "https://daybraeklaxry.github.io/criticjepa/" }
+      ]
+    },
+    {
+      "id": "aim-short",
+      "selected": true,
+      "title": "Aim Short to Reach Far: Your Frozen World Model Can Plan Better Than You Think",
+      "authorsHtml": "<b>Xvyuan Liu</b>*, Jianjie Fang*, Wei Wu, Chen Gao†, Yong Li†",
+      "venueHtml": "CoRL 2026 Workshop (Do Robots Need World Models?)",
+      "tldr": "Demonstrates that frozen latent world models fail at long-horizon planning largely because optimizing directly toward a distant final goal misguides early steps. Proposes Anchored Planning (AP), a training-free method that retrieves offline trajectory segments and aims at nearby intermediate anchors.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2609.30036" },
+        { "label": "code", "url": "https://github.com/daybraeklaxry/Aim-Short-to-Reach-Far" }
+      ]
+    },
+    {
+      "id": "caer",
+      "selected": true,
+      "title": "CAER: Causal Action Effect Reweighting for World Model Training",
+      "authorsHtml": "Jianjie Fang*, <b>Xvyuan Liu</b>*, Ziyou Wang, Rongze Tang, Zhaolu Wang, Zhuohang Li, Xin Zhang, Haisheng Su, Chen Gao†, Wei Wu, Xinlei Chen†, Yong Li†",
+      "venueHtml": "Preprint, Aug 2026",
+      "tldr": "Contrasts world-model predictions with and without action conditioning online to localize spatiotemporal tokens causally influenced by robot actions, dynamically reweighting training supervision away from static backgrounds without manual masks.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2608.30897" }
+      ]
+    },
+    {
+      "id": "st-evo",
+      "selected": true,
+      "title": "ST-EVO: Towards Generative Spatio-Temporal Evolution of Multi-Agent Communication Topologies",
+      "authorsHtml": "Xingjian Wu*, <b>Xvyuan Liu</b>*, Junkai Lu*, Siyuan Wang, Xiangfei Qiu, Yang Shu, Jilin Hu, Chenjuan Guo, Bin Yang†",
+      "venueHtml": "EMNLP 2026 <span class=\"award\">Oral</span>",
+      "tldr": "Introduces a generative framework for modeling the spatio-temporal evolution of multi-agent communication topologies, enabling LLM-based multi-agent systems to adapt their collaboration graphs dynamically across tasks and reasoning steps.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2602.14681" },
+        { "label": "code", "url": "https://github.com/decisionintelligence/ST-EVO" }
+      ]
+    },
+    {
+      "id": "seer",
+      "selected": true,
+      "title": "SEER: Transformer-based Robust Time Series Forecasting via Automated Patch Enhancement and Replacement",
+      "authorsHtml": "Xiangfei Qiu, <b>Xvyuan Liu</b>, Tianen Shen, Xingjian Wu, Hanyin Cheng, Bin Yang, Jilin Hu†",
+      "venueHtml": "ICML 2026",
+      "tldr": "Presents SEER, a robust Transformer forecasting framework that automatically detects corrupted or noisy temporal patches and performs targeted patch enhancement and replacement to preserve predictive accuracy under real-world anomalies.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2602.00589" },
+        { "label": "code", "url": "https://github.com/decisionintelligence/SEER" }
+      ]
+    },
+    {
+      "id": "astgi",
+      "selected": true,
+      "title": "ASTGI: Adaptive Spatio-Temporal Graph Interactions for Irregular Multivariate Time Series Forecasting",
+      "authorsHtml": "<b>Xvyuan Liu</b>*, Xiangfei Qiu*, Hanyin Cheng, Xingjian Wu, Chenjuan Guo, Bin Yang, Jilin Hu†",
+      "venueHtml": "ICLR 2026",
+      "tldr": "Addresses asynchronous sampling and irregular intervals in multivariate time series through point-wise temporal representations, neighborhood-adaptive graph construction, and dynamic spatio-temporal message passing.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2509.23313" },
+        { "label": "code", "url": "https://github.com/decisionintelligence/ASTGI" }
+      ]
+    },
+    {
+      "id": "apn",
+      "selected": true,
+      "title": "Rethinking Irregular Time Series Forecasting: A Simple yet Effective Baseline",
+      "authorsHtml": "<b>Xvyuan Liu</b>*, Xiangfei Qiu*, Xingjian Wu*, Zhengyu Li, Chenjuan Guo, Jilin Hu†, Bin Yang",
+      "venueHtml": "AAAI 2026 <span class=\"award\">Oral</span>",
+      "tldr": "Revisits irregular multivariate time series forecasting and proposes Adaptive Patching Network (APN) with Time-Aware Patch Aggregation (TAPA), delivering a clean, lightweight baseline that outperforms heavier specialized architectures across standard benchmarks.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2505.11250" },
+        { "label": "code", "url": "https://github.com/decisionintelligence/APN" }
+      ]
+    },
+    {
+      "id": "dbloss",
+      "selected": true,
+      "title": "DBLoss: Decomposition-based Loss Function for Time Series Forecasting",
+      "authorsHtml": "Xiangfei Qiu, Xingjian Wu, Hanyin Cheng, <b>Xvyuan Liu</b>, Chenjuan Guo, Jilin Hu†, Bin Yang",
+      "venueHtml": "NeurIPS 2025",
+      "tldr": "Proposes a model-agnostic decomposition-based loss function that separates predicted and ground-truth horizons into trend and seasonal components via exponential moving averages, consistently improving forecasting accuracy across diverse backbones.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2510.23672" },
+        { "label": "code", "url": "https://github.com/decisionintelligence/DBLoss" }
+      ]
+    },
+    {
+      "id": "worldarena2",
+      "selected": false,
+      "title": "WorldArena 2.0: Extending Embodied World Model Benchmarking on Modality, Functionality and Platform",
+      "authorsHtml": "Zhuohang Li*, Yiding Ma*, Yu Shang*, Lei Jin*, Shengyuan Wang, Jianjie Fang, Zhaolu Wang, <b>Xvyuan Liu</b>, Yinzhou Tang, Xin Jin, Ziyou Wang, Weikang Su, Xin Zhang, Haisheng Su, Weizhen He, Wei Wu, Haoyi Duan, Gordon Wetzstein, Xihui Liu, Dhruv Shah, Zhaoxiang Zhang, Zhibo Chen, Jun Zhu, Yonghong Tian, Tat-Seng Chua, Xin Wang, Wenwu Zhu, Chen Gao†, Yong Li†",
+      "venueHtml": "ICLR 2027",
+      "tldr": "Extends embodied world model evaluation beyond visual video fidelity along three axes: visuotactile modality, policy rollout functionality as interactive RL environments, and real-world robotic platform validation.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2605.17912" },
+        { "label": "code", "url": "https://github.com/WorldArena2/WorldArena-2.0" },
+        { "label": "leaderboard", "url": "https://huggingface.co/spaces/WorldArena/WorldArena2.0" }
+      ]
+    },
+    {
+      "id": "uniwam",
+      "selected": false,
+      "title": "UniW(A)M: A Unified Mixture-of-Experts Framework for World and World-Action Models",
+      "authorsHtml": "Jingbo Xu*, Jianjie Fang*, Zhuohang Li, Zihao Song, Zhaolu Wang, <b>Xvyuan Liu</b>, Xin Zhang, Haisheng Su, Yinzhou Tang, Chen Gao†, Wei Wu†, Yong Li†",
+      "venueHtml": "ICLR 2027",
+      "tldr": "Unifies video world models and world-action models inside a Mixture-of-Experts Diffusion Transformer architecture with an adaptive interface router, enabling shared physical dynamics across action-free and action-conditioned robotic tasks.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2610.18697" }
+      ]
+    },
+    {
+      "id": "tfmixer",
+      "selected": false,
+      "title": "Bridging Time and Frequency: A Joint Modeling Framework for Irregular Multivariate Time Series Forecasting",
+      "authorsHtml": "Xiangfei Qiu, Kangjia Yan, <b>Xvyuan Liu</b>, Xingjian Wu, Jilin Hu†",
+      "venueHtml": "ICML 2026",
+      "tldr": "Proposes TFMixer, a joint time- and frequency-domain modeling architecture tailored to irregularly sampled multivariate time series, capturing both localized asynchronous observations and global spectral patterns.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2602.00582" },
+        { "label": "code", "url": "https://github.com/decisionintelligence/TFMixer" }
+      ]
+    },
+    {
+      "id": "world-as-prompt",
+      "selected": false,
+      "title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
+      "authorsHtml": "Jianjie Fang*, Ziyou Wang*, Yichun Zheng*, Zhaolu Wang, Rongze Tang, Jiacheng Xu, <b>Xvyuan Liu</b>, Chen Gao†, Wei Wu, Xinlei Chen†, Yong Li",
+      "venueHtml": "Preprint, Dec 2026",
+      "tldr": "Introduces an observation-centric paradigm that uses an in-domain visual reference and appearance description to translate out-of-distribution observations back into the training visual domain for frozen robotic policies without policy retraining.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2612.03472" }
+      ]
+    },
+    {
+      "id": "mawam",
+      "selected": false,
+      "title": "MAWAM: Joint Imagination for Collaborative Robot Manipulation with a Multi-Agent World Action Model",
+      "authorsHtml": "Rongze Tang, Chenyu Zhou, Jianjie Fang, Ziming Liu, Zhaolu Wang, Ziyou Wang, <b>Xvyuan Liu</b>, Wei Wu, Chen Gao†, Yong Li, Zhibo Chen†",
+      "venueHtml": "Preprint, Nov 2026",
+      "tldr": "Formulates collaborative multi-robot manipulation through joint world-action imagination, modeling coupled multi-agent visual dynamics and coordinated action generation within a unified world-action model.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2611.29501" },
+        { "label": "project", "url": "https://embodiedcity.github.io/MAWAM/" }
+      ]
+    },
+    {
+      "id": "handworldbench",
+      "selected": false,
+      "title": "HandWorldBench: A Unified Benchmark for Hand-Centric World Models",
+      "authorsHtml": "Zhaolu Wang*, Jiacheng Xu*, Lihong Wang*, Shuqing Wang*, Jianjie Fang, Ziyou Wang, <b>Xvyuan Liu</b>, Rongze Tang, Yiding Ma, Xin Zhang, Jiawei Chen, Wei Wu, Chen Gao†, Yong Li†, Zhibo Chen",
+      "venueHtml": "Preprint, Nov 2026",
+      "tldr": "Establishes a unified benchmark evaluating hand-centric world models across human hands and simulated/real dexterous hands along six axes: visual quality, hand fidelity, appearance consistency, instruction following, physical consistency, and temporal coherence.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2611.24731" },
+        { "label": "project", "url": "https://embodiedcity.github.io/HandWorldBench/" },
+        { "label": "data", "url": "https://huggingface.co/datasets/EmbodiedCity/HandWorldBench" }
+      ]
+    },
+    {
+      "id": "impact",
+      "selected": false,
+      "title": "IMPACT: Attention Is the Interaction Map for Scalable Interaction-Aware World Model Training",
+      "authorsHtml": "Rongze Tang*, Jianjie Fang*, Zhaolu Wang, Ziyou Wang, <b>Xvyuan Liu</b>, Haisheng Su, Xin Zhang, Wei Wu, Chen Gao†, Yong Li, Zhibo Chen†",
+      "venueHtml": "Preprint, Aug 2026",
+      "tldr": "Addresses supervision imbalance in video world models by extracting object-conditioned cross-attention priors calibrated with local prediction errors to build an internal interaction map that focuses denoising loss on physical interaction regions without dense external labels.",
+      "links": [
+        { "label": "paper", "url": "https://arxiv.org/abs/2609.00161" },
+        { "label": "project", "url": "https://embodiedcity.github.io/IMPACT/" }
+      ]
+    }
+  ],
+  "talksAndSlides": [
+    {
+      "year": "2026",
+      "title": "Research Overview & Internship Application Deck",
+      "targetPath": "assets/slides/research_slides.pdf",
+      "status": "Slides / PPT coming soon"
+    },
+    {
+      "year": "2026",
+      "title": "EMNLP 2026 Oral Presentation — ST-EVO: Generative Spatio-Temporal Evolution of Multi-Agent Topologies",
+      "targetPath": "assets/slides/stevo_emnlp2026_oral.pdf",
+      "status": "Slides coming soon"
+    },
+    {
+      "year": "2026",
+      "title": "AAAI 2026 Oral Presentation — APN: Rethinking Irregular Time Series Forecasting",
+      "targetPath": "assets/slides/apn_aaai2026_oral.pdf",
+      "status": "Slides coming soon"
+    }
+  ]
+}
