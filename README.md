@@ -9,8 +9,7 @@ Zero build step required — ready to preview locally or push straight to GitHub
 1. **Avatar Photo**
    - Currently using your uploaded illustration at `assets/img/avatar.jpg`. Replace that file anytime with a new square photo (`800×800` recommended) — no HTML edits needed.
 2. **Curriculum Vitae (CV)**
-   - Place your PDF at `assets/files/Xvyuan_Liu_CV.pdf`.
-   - In `index.html`, find `<!-- CV LINK -->` inside `.dock`, uncomment the `<a>` tag, and remove the placeholder `<button>`.
+   - Currently linked live to `assets/files/Xvyuan_Liu_CV.pdf`. Replace that file anytime to update your CV — no HTML edits needed.
 3. **Life Gallery Photos**
    - Add photos to `assets/img/life/` and replace `.photo-grid-placeholder` in `life/index.html` with the commented-out `<div class="photo-grid">...</div>` template. The masonry layout and lightbox viewer activate automatically.
 
